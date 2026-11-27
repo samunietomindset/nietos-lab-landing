@@ -25,6 +25,29 @@ a{color:#E6C766}a:hover{color:#F3DE9C}
 details summary{cursor:pointer;list-style:none}
 details summary::-webkit-details-marker{display:none}
 @media (max-width:720px){.h2{font-size:32px}.hero-h1{font-size:38px !important}}
+@media (max-width:720px){
+.nav-wrap{min-height:56px !important;flex-wrap:nowrap !important;gap:12px !important}
+.nav-logo{font-size:19px !important}
+.nav-links{display:none !important}
+.nav-cta{min-height:38px !important;padding:0 14px !important;font-size:14px !important;border-radius:9px !important;white-space:nowrap}
+.hero{padding:20px 0 48px !important}
+.hero-in{gap:14px !important}
+.hero-eyebrow{font-size:11px !important;letter-spacing:0.1em !important}
+.hero-h1{font-size:29px !important;line-height:1.12 !important}
+.hero-video{order:3;gap:8px !important;margin-top:4px !important}
+.hero-step span{font-size:15px !important}
+.hero-step span:first-child{width:24px !important;height:24px !important;font-size:13px !important}
+.hero-video > div:nth-child(2){border-radius:16px !important}
+.hero-video video{border-radius:14px !important}
+.hero-video > p{font-size:13px !important}
+.hero-ctas{order:4;width:100%;flex-direction:column;gap:10px !important}
+.hero-ctas a{width:100%}
+.hero-sub{order:5;font-size:16px !important;margin-top:10px !important}
+.hero-in > div:last-child{order:6;grid-template-columns:1fr 1fr !important;margin-top:8px !important}
+.hero-in > div:last-child > div{padding:14px 10px !important}
+.hero-in > div:last-child > div > div:first-child{font-size:22px !important}
+.hero-in > div:last-child > div > div:last-child{font-size:12px !important;line-height:1.4}
+}
 </style>
 </head>
 <body>
@@ -32,33 +55,33 @@ details summary::-webkit-details-marker{display:none}
 
 <!-- NAV -->
 <header style="border-bottom:1px solid #1C1914">
-<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;min-height:72px">
-<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;color:#F5F2EA;letter-spacing:-0.01em">Nieto´s <span style="color:#D4AF37">LAB</span></div>
-<nav aria-label="Secciones" style="display:flex;gap:28px;flex-wrap:wrap;font-size:15px">
+<div class="wrap nav-wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;min-height:72px">
+<div class="nav-logo" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;color:#F5F2EA;letter-spacing:-0.01em">Nieto´s <span style="color:#D4AF37">LAB</span></div>
+<nav class="nav-links" aria-label="Secciones" style="display:flex;gap:28px;flex-wrap:wrap;font-size:15px">
 <a href="#embudo" style="color:#CFC9BD;text-decoration:none">El método</a>
 <a href="#portafolio" style="color:#CFC9BD;text-decoration:none">Portafolio</a>
 <a href="#edicion" style="color:#CFC9BD;text-decoration:none">Edición</a>
 <a href="#planes" style="color:#CFC9BD;text-decoration:none">Packs</a>
 <a href="#faq" style="color:#CFC9BD;text-decoration:none">Preguntas</a>
 </nav>
-<a class="btn" href="https://ig.me/m/samunietomusic" target="_blank" rel="noopener" style="min-height:44px;padding:0 20px;font-size:15px">Quiero mi anuncio</a>
+<a class="btn nav-cta" href="https://ig.me/m/samunietomusic" target="_blank" rel="noopener" style="min-height:44px;padding:0 20px;font-size:15px">Quiero mi anuncio</a>
 </div>
 </header>
 
 <!-- HERO -->
-<section style="padding:96px 0 72px;background:radial-gradient(900px 420px at 50% 0%, #2A2210 0%, #08080A 70%)">
-<div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px">
-<p class="eyebrow">Anuncios top con IA · TOFU · MOFU · BOFU</p>
+<section class="hero" style="padding:96px 0 72px;background:radial-gradient(900px 420px at 50% 0%, #2A2210 0%, #08080A 70%)">
+<div class="wrap hero-in" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px">
+<p class="eyebrow hero-eyebrow">Anuncios top con IA · TOFU · MOFU · BOFU</p>
 <h1 class="hero-h1" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:64px;line-height:1.04;letter-spacing:-0.03em;margin:0;color:#F5F2EA;max-width:1000px">Otros te mandan 50 videos para ver cuál funciona. <span style="color:#D4AF37">Nosotros te hacemos los que tu embudo necesita.</span></h1>
-<p style="margin:0;max-width:720px;font-size:20px;color:#B3ADA2">Anuncios top, hechos con IA de primer nivel, para atraer, convencer y cerrar. Cada uno con su etapa, su ángulo y su gancho definidos antes de producir, sobre una estructura validada y editado por profesionales. En 9:16, 4:5 y 16:9.</p>
-<div style="display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:960px;margin-top:8px">
-<div style="display:flex;align-items:center;gap:10px"><span style="width:30px;height:30px;border-radius:50%;background:#D4AF37;color:#0A0906;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center">1</span><span style="color:#B3ADA2;font-size:17px">Paso 1: <strong style="color:#F5F2EA">Mira el video</strong></span></div>
+<p class="hero-sub" style="margin:0;max-width:720px;font-size:20px;color:#B3ADA2">Anuncios top, hechos con IA de primer nivel, para atraer, convencer y cerrar. Cada uno con su etapa, su ángulo y su gancho definidos antes de producir, sobre una estructura validada y editado por profesionales. En 9:16, 4:5 y 16:9.</p>
+<div class="hero-video" style="display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:960px;margin-top:8px">
+<div class="hero-step" style="display:flex;align-items:center;gap:10px"><span style="width:30px;height:30px;border-radius:50%;background:#D4AF37;color:#0A0906;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center">1</span><span style="color:#B3ADA2;font-size:17px">Paso 1: <strong style="color:#F5F2EA">Mira el video</strong></span></div>
 <div style="width:100%;border-radius:20px;padding:2px;background:linear-gradient(135deg,#D4AF37,#3A3222 40%,#3A3222 60%,#D4AF37)">
 <video src="assets/vsl-nietos-lab.mp4" poster="assets/vsl-nietos-lab.jpg" controls="controls" playsinline="playsinline" preload="metadata" aria-label="Video de presentación de Nieto´s LAB" style="display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#000"></video>
 </div>
 <p style="margin:0;font-size:14px;color:#9A9488">Activa el sonido · 46 segundos</p>
 </div>
-<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
+<div class="hero-ctas" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
 <a class="btn" href="https://ig.me/m/samunietomusic" target="_blank" rel="noopener">Quiero mi primer anuncio</a>
 <a class="btn-ghost" href="#portafolio">Ver portafolio</a>
 </div>
