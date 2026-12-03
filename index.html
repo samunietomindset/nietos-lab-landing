@@ -343,18 +343,18 @@ details summary::-webkit-details-marker{display:none}
   function msgFor(a){
     var label=clean(a.textContent);
     var card=a.closest('.card');
-    if(!card){return 'Hola, vengo de la landing de Nieto´s LAB y quiero mi primer anuncio. ¿Agendamos una llamada?';}
+    if(!card){return 'Hola, quiero agendar una llamada para mi primer anuncio con Nieto´s LAB.';}
     var price=card.querySelector('.price');
     var titleEl=card.querySelector('h3')||card.querySelector('p');
     var title=clean(titleEl&&titleEl.textContent);
     if(/pieza/i.test(title)||/pieza/i.test(label)){
-      return 'Hola, quiero mi primer anuncio con una pieza suelta (40 USD) de Nieto´s LAB. ¿Agendamos una llamada?';
+      return 'Hola, quiero agendar una llamada para mi primer anuncio: pieza suelta (40 USD) de Nieto´s LAB.';
     }
     if(price){
       var unit=clean(price.nextElementSibling&&price.nextElementSibling.textContent)||'USD';
-      return 'Hola, quiero el pack «'+title+'» ('+clean(price.textContent)+' '+unit+') de Nieto´s LAB. ¿Agendamos una llamada?';
+      return 'Hola, quiero agendar una llamada para el pack «'+title+'» ('+clean(price.textContent)+' '+unit+') de Nieto´s LAB.';
     }
-    return 'Hola, quiero un anuncio como «'+title+'» de Nieto´s LAB. ¿Agendamos una llamada?';
+    return 'Hola, quiero agendar una llamada para un anuncio como «'+title+'» de Nieto´s LAB.';
   }
   function copy(t){
     try{ if(navigator.clipboard&&window.isSecureContext){ navigator.clipboard.writeText(t).catch(function(){fallback(t);}); return; } }catch(e){}
