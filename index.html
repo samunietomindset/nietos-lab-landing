@@ -335,5 +335,50 @@ details summary::-webkit-details-marker{display:none}
 </footer>
 
 </div>
+
+<div id="dm-toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);opacity:0;transition:all .25s ease;z-index:9999;width:min(92vw,520px);box-sizing:border-box;background:#141310;border:1px solid #D4AF37;color:#F5F2EA;border-radius:16px;padding:16px 20px;font:500 15px/1.45 Inter,system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.6);pointer-events:none"></div>
+<script>
+(function(){
+  function clean(t){return (t||'').replace(/\s+/g,' ').trim();}
+  function msgFor(a){
+    var label=clean(a.textContent);
+    var card=a.closest('.card');
+    if(!card){return 'Hola, vengo de la landing de Nieto´s LAB y quiero mi primer anuncio. ¿Agendamos una llamada?';}
+    var price=card.querySelector('.price');
+    var titleEl=card.querySelector('h3')||card.querySelector('p');
+    var title=clean(titleEl&&titleEl.textContent);
+    if(/pieza/i.test(title)||/pieza/i.test(label)){
+      return 'Hola, quiero mi primer anuncio con una pieza suelta (40 USD) de Nieto´s LAB. ¿Agendamos una llamada?';
+    }
+    if(price){
+      var unit=clean(price.nextElementSibling&&price.nextElementSibling.textContent)||'USD';
+      return 'Hola, quiero el pack «'+title+'» ('+clean(price.textContent)+' '+unit+') de Nieto´s LAB. ¿Agendamos una llamada?';
+    }
+    return 'Hola, quiero un anuncio como «'+title+'» de Nieto´s LAB. ¿Agendamos una llamada?';
+  }
+  function copy(t){
+    try{ if(navigator.clipboard&&window.isSecureContext){ navigator.clipboard.writeText(t).catch(function(){fallback(t);}); return; } }catch(e){}
+    fallback(t);
+  }
+  function fallback(t){
+    var ta=document.createElement('textarea'); ta.value=t; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.top='-1000px';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,t.length);
+    try{document.execCommand('copy');}catch(e){} document.body.removeChild(ta);
+  }
+  var toast=document.getElementById('dm-toast');
+  function show(t){
+    toast.innerHTML='<b style="color:#D4AF37">✓ Mensaje copiado</b><br>Pégalo en el chat y envíalo:<br><span style="color:#B3ADA2">“'+t.replace(/</g,'&lt;')+'”</span>';
+    toast.style.opacity='1'; toast.style.transform='translateX(-50%) translateY(0)';
+  }
+  document.querySelectorAll('a[href*="ig.me/m/"]').forEach(function(a){
+    a.addEventListener('click',function(ev){
+      ev.preventDefault();
+      var m=msgFor(a); copy(m); show(m);
+      var href=a.href;
+      setTimeout(function(){ window.location.href=href; },1600);
+    });
+  });
+})();
+</script>
 </body>
 </html>
